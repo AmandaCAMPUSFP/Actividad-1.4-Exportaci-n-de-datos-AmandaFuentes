@@ -1,0 +1,73 @@
+{
+  "biblioteca": {
+    "informacion": {
+      "nombre": "Biblioteca Municipal",
+      "fecha": "27/10/2025",
+      "totalLibros": 4
+    },
+    "categorias": {
+      "Ficción": {
+        "totalLibros": 2,
+        "libros": [
+          {
+            "isbn": "978-84-123",
+            "titulo": "El Quijote",
+            "autor": "Miguel de Cervantes",
+            "año": 1605,
+            "paginas": 863,
+            "disponible": true,
+            "prestamos": 150
+          },
+          {
+            "isbn": "978-84-456",
+            "titulo": "Cien años de soledad",
+            "autor": "Gabriel García Márquez",
+            "año": 1967,
+            "paginas": 471,
+            "disponible": false,
+            "prestamos": 98
+          }
+        ],
+        "estadisticas": {
+          "totalPrestamos": 248,
+          "prestamosMedio": 124.0,
+          "libroMasPrestado": "El Quijote"
+        }
+      },
+      "Ciencia": {
+        "totalLibros": 2,
+        "libros": [
+          {
+            "isbn": "978-84-789",
+            "titulo": "Breve historia del tiempo",
+            "autor": "Stephen Hawking",
+            "año": 1988,
+            "paginas": 256,
+            "disponible": true,
+            "prestamos": 120
+          },
+          {
+            "isbn": "978-84-987",
+            "titulo": "Sapiens",
+            "autor": "Yuval Noah Harari",
+            "año": 2011,
+            "paginas": 498,
+            "disponible": true,
+            "prestamos": 95
+          }
+        ],
+        "estadisticas": {
+          "totalPrestamos": 215,
+          "prestamosMedio": 107.5,
+          "libroMasPrestado": "Breve historia del tiempo"
+        }
+      }
+    },
+    "resumenGlobal": {
+      "totalCategorias": 2,
+      "totalLibros": 4,
+      "librosDisponibles": 3,
+      "librosPrestados": 1
+    }
+  }
+}

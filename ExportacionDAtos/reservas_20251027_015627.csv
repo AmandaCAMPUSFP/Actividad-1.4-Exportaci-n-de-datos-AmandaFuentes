@@ -1,0 +1,2 @@
+ID;ClienteNombre;ClienteEmail;HabitacionNum;TipoHabitacion;FechaEntrada;FechaSalida;Noches;PrecioTotal;Estado
+1;Juan García;juan@email.com;101;Doble;20/10/2025;23/10/2025;3;270,00;Confirmada

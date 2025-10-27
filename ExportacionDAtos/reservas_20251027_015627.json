@@ -1,0 +1,53 @@
+{
+  "hotel": {
+    "informacion": {
+      "nombre": "Hotel Paradise",
+      "fecha": "27/10/2025",
+      "totalReservas": 1
+    },
+    "clientes": {
+      "1": {
+        "nombre": "Juan García",
+        "email": "juan@email.com",
+        "telefono": "666111222"
+      }
+    },
+    "habitaciones": {
+      "101": {
+        "tipo": "Doble",
+        "precioPorNoche": 90.0,
+        "disponible": false
+      }
+    },
+    "reservas": [
+      {
+        "id": 1,
+        "clienteId": 1,
+        "habitacionNumero": 101,
+        "fechaEntrada": "20/10/2025",
+        "fechaSalida": "23/10/2025",
+        "noches": 3,
+        "precioTotal": 270,00,
+        "estado": "Confirmada"
+      }
+    ],
+    "estadisticas": {
+      "porTipoHabitacion": {
+        "Doble": {
+          "totalReservas": 1,
+          "ingresos": 270,00,
+          "porcentaje": 100,0
+        }
+      },
+      "porEstado": {
+        "Confirmada":1
+      },
+      "resumen": {
+        "totalReservas": 1,
+        "ingresosTotal": 270,00,
+        "nochesReservadas": 3,
+        "ocupacionMedia": 300,0
+      }
+    }
+  }
+}

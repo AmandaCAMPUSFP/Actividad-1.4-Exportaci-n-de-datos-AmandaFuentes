@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+  <informacion>
+    <nombre>Biblioteca Municipal</nombre>
+    <fecha>27/10/2025</fecha>
+    <totalLibros>4</totalLibros>
+  </informacion>
+  <categorias>
+    <categoria nombre="Ficción" totalLibros="2">
+      <libro isbn="978-84-123" disponible="true">
+        <titulo>El Quijote</titulo>
+        <autor>Miguel de Cervantes</autor>
+        <año>1605</año>
+        <paginas>863</paginas>
+        <prestamos>150</prestamos>
+      </libro>
+      <libro isbn="978-84-456" disponible="false">
+        <titulo>Cien años de soledad</titulo>
+        <autor>Gabriel García Márquez</autor>
+        <año>1967</año>
+        <paginas>471</paginas>
+        <prestamos>98</prestamos>
+      </libro>
+      <estadisticas>
+        <totalPrestamos>248</totalPrestamos>
+        <prestamosMedio>124.0</prestamosMedio>
+      </estadisticas>
+    </categoria>
+    <categoria nombre="Ciencia" totalLibros="2">
+      <libro isbn="978-84-789" disponible="true">
+        <titulo>Breve historia del tiempo</titulo>
+        <autor>Stephen Hawking</autor>
+        <año>1988</año>
+        <paginas>256</paginas>
+        <prestamos>120</prestamos>
+      </libro>
+      <libro isbn="978-84-987" disponible="true">
+        <titulo>Sapiens</titulo>
+        <autor>Yuval Noah Harari</autor>
+        <año>2011</año>
+        <paginas>498</paginas>
+        <prestamos>95</prestamos>
+      </libro>
+      <estadisticas>
+        <totalPrestamos>215</totalPrestamos>
+        <prestamosMedio>107.5</prestamosMedio>
+      </estadisticas>
+    </categoria>
+  </categorias>
+  <resumenGlobal>
+    <totalCategorias>2</totalCategorias>
+    <totalLibros>4</totalLibros>
+    <librosDisponibles>3</librosDisponibles>
+    <librosPrestados>1</librosPrestados>
+  </resumenGlobal>
+</biblioteca>
